@@ -91,7 +91,8 @@ If you still don't have any subscription purchased you can use still use RHEL fo
 Self-Support
 [root@ip-172-31-34-220 ~]# subscription-manager service-level --set=Self-Support
 service_level_agreement set to "Self-Support".
-[root@ip-172-31-34-220 ~]#
+[root@ip-172-31-34-220 ~]# subscription-manager service-level --show
+Current service level: Self-Support
 [root@ip-172-31-34-220 ~]# subscription-manager list --available
 +-------------------------------------------+
     Available Subscriptions
