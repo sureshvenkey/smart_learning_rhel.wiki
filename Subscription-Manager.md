@@ -4,13 +4,13 @@
 * List and Attach to the Subscription by mentioning the pool id (subscription-manager list --available; subscription-manager attach --pool=<POOLID>) 
 * List and enable the repo for update (subscription-manager repo --list; subscription-manager repo --enable=<REPONAME>) 
 
-1. Configuring internet proxy details (proxy_hostname=85.254.112.20, proxy_port=8080)  
+## 1. Configuring internet proxy details (proxy_hostname=85.254.112.20, proxy_port=8080)  
 ```
 [root@ip-172-31-34-220 ~]# subscription-manager config  
 subscription-manager config --server.proxy_hostname=85.254.112.20 --server.proxy_port=8080  
 subscription-manager config  
 ```
-2. To see the status of the subscription. If already subscribed it will show as **"Subscribed"** or **"Unknown"** 
+## 2. To see the status of the subscription. If already subscribed it will show as **"Subscribed"** or **"Unknown"** 
 
 **Subscribed System will look like below**
 ```
@@ -67,8 +67,7 @@ The system has been registered with ID: 3bc00519-9c2c-4a3a-bd25-d643f6818167
 The registered system name is: ip-172-31-34-220.ap-south-1.compute.internal  
 [root@ip-172-31-34-220 yum.repos.d]# 
 ```
-Optional Step:  
-To view the types of service-level available for our subscriptions. If we don't have any subscriptions we can see only "Self-Support" in **"subscription-manager service-level --list"** command
+## Optional Step:  To view the types of service-level available for our subscriptions. If we don't have any subscriptions we can see only "Self-Support" in **"subscription-manager service-level --list"** command
 ```
 [root@ip-172-31-34-220 ~]# subscription-manager service-level --list
 subscription-manager service-level --list
@@ -165,7 +164,7 @@ Entitlement Type:    Physical
 [root@ip-172-31-34-220 ~]#
 ```
 
-3. To see the list of subscriptions use, if we have multiple subscriptions multiple entries might be shown, each having uniq "**Pool ID**"
+## 3. To see the list of subscriptions use, if we have multiple subscriptions multiple entries might be shown, each having uniq "**Pool ID**"
 ```
 subscription-manager list --available
 root@kerneltalks # subscription-manager list --available
@@ -196,7 +195,7 @@ Subscription Type: Stackable (Temporary)
 Ends: 12/01/2018
 System Type: Virtual
 ```
-4. If you know the actual subscription name, then you can attach it to the subscription by mentioning the **Pool ID** or you may specify the **--auto** to automatically detect appropriate subscription.
+## 4. If you know the actual subscription name, then you can attach it to the subscription by mentioning the **Pool ID** or you may specify the **--auto** to automatically detect appropriate subscription.
 ```
 # subscription-manager attach --pool=8a85f98c6011059f0160110a2ae6000f
 Successfully attached a subscription for: Red Hat Enterprise Linux for Virtual Datacenters, Standard
@@ -205,7 +204,7 @@ Installed Product Current Status:
 Product Name: Red Hat Enterprise Linux Server
 Status: Subscribed
 ```
-5. list all repos available in the attached subscription and Enable the reqired repo
+## 5. list all repos available in the attached subscription and Enable the reqired repo
 ```
 # subscription-manager repos --list
 # subscription-manager repos --enable rhel-6-server-rhv-4-agent-beta-debug-rpms
