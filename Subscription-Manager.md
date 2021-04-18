@@ -44,5 +44,14 @@ Subscription Type: Stackable (Temporary)
 Ends: 12/01/2018
 System Type: Virtual
 ```
+4. If you know the actual subscription name, then you can attach it to the subscription by mentioning the **Pool ID** or you may specify the **--auto** to automatically detect appropriate subscription.
+```
+# subscription-manager attach --pool=8a85f98c6011059f0160110a2ae6000f
+Successfully attached a subscription for: Red Hat Enterprise Linux for Virtual Datacenters, Standard
+# subscription-manager attach --auto
+Installed Product Current Status:
+Product Name: Red Hat Enterprise Linux Server
+Status: Subscribed
+```
 
 
