@@ -224,5 +224,5 @@ Repository 'rhel-6-server-rhv-4-agent-beta-debug-rpms' is enabled for this syste
 8.2
 8.3
 [root@ip-172-31-34-220 ~]# subscription-manager release --set=8.3
-[root@ip-172-31-34-220 ~]# subscription-manager release status                    (To view the current set release)
+[root@ip-172-31-34-220 ~]# subscription-manager release show                    (To view the current set release)
 ```
