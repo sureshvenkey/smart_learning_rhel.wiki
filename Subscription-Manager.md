@@ -54,5 +54,7 @@ Installed Product Current Status:
 Product Name: Red Hat Enterprise Linux Server
 Status: Subscribed
 ```
-
+5. Enabling repo
+# subscription-manager repos --enable rhel-6-server-rhv-4-agent-beta-debug-rpms
+Repository 'rhel-6-server-rhv-4-agent-beta-debug-rpms' is enabled for this system.
 
