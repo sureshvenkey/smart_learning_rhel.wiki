@@ -32,6 +32,27 @@ Overall Status: Current
 
 System Purpose Status: Matched
 
+[root@ip-172-31-34-220 ~]# subscription-manager status
++-------------------------------------------+
+   System Status Details
++-------------------------------------------+
+Overall Status: Unknown
+
+System Purpose Status: Unknown
+
+[root@ip-172-31-34-220 ~]# subscription-manager list
++-------------------------------------------+
+    Installed Product Status
++-------------------------------------------+
+Product Name:   Red Hat Enterprise Linux for x86_64
+Product ID:     479
+Version:        8.3
+Arch:           x86_64
+Status:         Unknown
+Status Details:
+Starts:
+Ends:
+
 [root@ip-172-31-34-220 ~]#
 [root@ip-172-31-34-220 yum.repos.d]# subscription-manager register --username=sureshvenkey --password=xxxxxxxxx  
 Registering to: subscription.rhsm.redhat.com:443/subscription  
