@@ -49,9 +49,8 @@ Standard
 None
 Premium
 Self-Support
-```
 [root@ip-172-31-34-220 ~]#
-
+```
 
 If you still don't have any subscription purchased you can use still use RHEL for personal use by setting the service-level to **Self-Support** and use the **Red Hat Developer Subscription for Individuals** subscription
 
