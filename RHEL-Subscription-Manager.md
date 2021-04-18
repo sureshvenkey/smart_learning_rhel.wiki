@@ -212,7 +212,7 @@ Status: Subscribed
 Repository 'rhel-6-server-rhv-4-agent-beta-debug-rpms' is enabled for this system.
 ```
 
-Optional Important Step: To update to a particular release by mentioning the release
+## Optional Important Step: To update to a particular release by mentioning the release
 ```
 [root@ip-172-31-34-220 ~]# subscription-manager release --list
 +-------------------------------------------+
