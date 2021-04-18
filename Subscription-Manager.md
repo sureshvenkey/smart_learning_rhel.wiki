@@ -51,6 +51,91 @@ Premium
 Self-Support
 ```
 [root@ip-172-31-34-220 ~]#
+
+
+If you still don't have any subscription purchased you can use still use RHEL for personal use by setting the service-level to **Self-Support** and use the **Red Hat Developer Subscription for Individuals** subscription
+
+```
+[root@ip-172-31-34-220 ~]# subscription-manager service-level --list
++-------------------------------------------+
+           Available Service Levels
++-------------------------------------------+
+Self-Support
+[root@ip-172-31-34-220 ~]# subscription-manager service-level --set=Self-Support
+service_level_agreement set to "Self-Support".
+[root@ip-172-31-34-220 ~]#
+[root@ip-172-31-34-220 ~]# subscription-manager list --available
++-------------------------------------------+
+    Available Subscriptions
++-------------------------------------------+
+Subscription Name:   Red Hat Developer Subscription for Individuals
+Provides:            dotNET on RHEL Beta (for RHEL Server)
+                     Red Hat CodeReady Linux Builder for x86_64
+                     Red Hat Enterprise Linux for SAP HANA for x86_64
+                     Red Hat Ansible Engine
+                     RHEL for SAP HANA - Update Services for SAP Solutions
+                     Red Hat Enterprise Linux Scalable File System (for RHEL Server) - Extended Update Support
+                     RHEL for SAP HANA - Extended Update Support
+                     Red Hat Container Images Beta
+                     Red Hat Ansible Automation Platform
+                     Red Hat Enterprise Linux Atomic Host Beta
+                     Red Hat Container Images
+                     Red Hat Enterprise Linux Load Balancer (for RHEL Server)
+                     Red Hat Container Development Kit
+                     Red Hat Beta
+                     Red Hat EUCJP Support (for RHEL Server) - Extended Update Support
+                     RHEL for SAP (for IBM Power LE) - Update Services for SAP Solutions
+                     Red Hat Enterprise Linux High Availability for x86_64
+                     MRG Realtime
+                     Red Hat Enterprise Linux Load Balancer (for RHEL Server) - Extended Update Support
+                     dotNET on RHEL (for RHEL Server)
+                     Red Hat CodeReady Linux Builder for x86_64 - Extended Update Support
+                     Red Hat Enterprise Linux High Availability - Update Services for SAP Solutions
+                     Red Hat Enterprise Linux Resilient Storage for x86_64 - Extended Update Support
+                     Red Hat Enterprise Linux High Availability for x86_64 - Extended Update Support
+                     Oracle Java (for RHEL Server)
+                     Red Hat Enterprise Linux Resilient Storage for x86_64
+                     Red Hat Enterprise Linux Server - Update Services for SAP Solutions
+                     Red Hat Software Collections (for RHEL Server)
+                     Red Hat Enterprise Linux for ARM 64
+                     Red Hat Enterprise Linux High Performance Networking (for RHEL Server)
+                     Red Hat Enterprise Linux Scalable File System (for RHEL Server)
+                     Red Hat Enterprise Linux for Real Time
+                     Red Hat Enterprise Linux High Performance Networking (for RHEL Server) - Extended Update Support
+                     RHEL for SAP - Update Services for SAP Solutions
+                     Oracle Java (for RHEL Server) - Extended Update Support
+                     Red Hat Enterprise Linux Atomic Host
+                     Red Hat CodeReady Linux Builder for ARM 64
+                     Red Hat Developer Tools (for RHEL Server)
+                     Red Hat Software Collections Beta (for RHEL Server)
+                     Red Hat Enterprise Linux Server
+                     Red Hat Enterprise Linux for SAP Applications for x86_64
+                     Red Hat Developer Tools Beta (for RHEL Server)
+                     Red Hat Enterprise Linux for x86_64
+                     Red Hat Enterprise Linux for x86_64 - Extended Update Support
+                     RHEL for SAP - Extended Update Support
+                     Red Hat Developer Toolset (for RHEL Server)
+                     Red Hat Enterprise Linux High Performance Networking (for RHEL Compute Node)
+                     Red Hat S-JIS Support (for RHEL Server) - Extended Update Support
+SKU:                 RH00798
+Contract:
+Pool ID:             8a85f99c78d767f10178e36f3c0b6aa2
+Provides Management: No
+Available:           16
+Suggested:           1
+Service Type:
+Roles:
+Service Level:       Self-Support
+Usage:
+Add-ons:
+Subscription Type:   Standard
+Starts:              04/18/2021
+Ends:                04/18/2022
+Entitlement Type:    Physical
+
+[root@ip-172-31-34-220 ~]#
+```
+
 3. To see the list of subscriptions use, if we have multiple subscriptions multiple entries might be shown, each having uniq "**Pool ID**"
 ```
 subscription-manager list --available
@@ -98,3 +183,13 @@ Status: Subscribed
 Repository 'rhel-6-server-rhv-4-agent-beta-debug-rpms' is enabled for this system.
 ```
 
+[root@ip-172-31-34-220 ~]# subscription-manager release --list
++-------------------------------------------+
+          Available Releases
++-------------------------------------------+
+8
+8.0
+8.1
+8.2
+8.3
+[root@ip-172-31-34-220 ~]#
