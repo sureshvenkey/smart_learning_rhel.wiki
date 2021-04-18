@@ -10,7 +10,9 @@
 subscription-manager config --server.proxy_hostname=85.254.112.20 --server.proxy_port=8080  
 subscription-manager config  
 ```
-2. To see the status of the subscription. If already subscribed it will show as **"Subscribed"** or **"Unknown"** If 
+2. To see the status of the subscription. If already subscribed it will show as **"Subscribed"** or **"Unknown"** 
+
+**Subscribed System will look like below**
 ```
 [root@ip-172-31-34-220 ~]# subscription-manager list
 +-------------------------------------------+
@@ -31,7 +33,9 @@ Ends:           04/18/2022
 Overall Status: Current
 
 System Purpose Status: Matched
-
+```
+**Unsubscribed System will look like**
+```
 [root@ip-172-31-34-220 ~]# subscription-manager status
 +-------------------------------------------+
    System Status Details
