@@ -8,6 +8,8 @@ subscription-manager list
 Registering to: subscription.rhsm.redhat.com:443/subscription  
 The system has been registered with ID: 3bc00519-9c2c-4a3a-bd25-d643f6818167  
 The registered system name is: ip-172-31-34-220.ap-south-1.compute.internal  
-[root@ip-172-31-34-220 yum.repos.d]#  
+[root@ip-172-31-34-220 yum.repos.d]# 
+3. To see the list of subscriptions use, if we have multiple subscriptions multiple entries might be shown, each having uniq "**Pool ID**"
+subscription-manager list --available
 
 
