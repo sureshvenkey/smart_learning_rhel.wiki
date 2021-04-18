@@ -6,15 +6,15 @@
 
 ## 1. Configuring internet proxy details (proxy_hostname=10.10.11.127, proxy_port=8080)  
 ```
-[root@ip-172-31-34-220 ~]# subscription-manager config  
-[root@ip-172-31-34-220 ~]# subscription-manager config --server.proxy_hostname=10.10.11.127--server.proxy_port=8080  
-[root@ip-172-31-34-220 ~]# subscription-manager config  
+[root@ip- ~]# subscription-manager config  
+[root@ip- ~]# subscription-manager config --server.proxy_hostname=10.10.11.127--server.proxy_port=8080  
+[root@ip- ~]# subscription-manager config  
 ```
 ## 2. To see the status of the subscription. If already subscribed it will show as **"Subscribed"** or **"Unknown"** 
 
 **Subscribed System will look like below**
 ```
-[root@ip-172-31-34-220 ~]# subscription-manager list
+[root@ip- ~]# subscription-manager list
 +-------------------------------------------+
     Installed Product Status
 +-------------------------------------------+
@@ -26,7 +26,7 @@ Status:         Subscribed
 Status Details:
 Starts:         04/18/2021
 Ends:           04/18/2022
-[root@ip-172-31-34-220 ~]# subscription-manager status
+[root@ip- ~]# subscription-manager status
 +-------------------------------------------+
    System Status Details
 +-------------------------------------------+
@@ -36,7 +36,7 @@ System Purpose Status: Matched
 ```
 **Unsubscribed System will look like**
 ```
-[root@ip-172-31-34-220 ~]# subscription-manager status
+[root@ip- ~]# subscription-manager status
 +-------------------------------------------+
    System Status Details
 +-------------------------------------------+
@@ -44,7 +44,7 @@ Overall Status: Unknown
 
 System Purpose Status: Unknown
 
-[root@ip-172-31-34-220 ~]# subscription-manager list
+[root@ip- ~]# subscription-manager list
 +-------------------------------------------+
     Installed Product Status
 +-------------------------------------------+
@@ -61,7 +61,7 @@ Ends:
 ```
 **To Register use below command**
 ```
-[root@ip-172-31-34-220 yum.repos.d]# subscription-manager register --username=sureshvenkey --password=xxxxxxxxx  
+[root@ip- yum.repos.d]# subscription-manager register --username=sureshvenkey --password=xxxxxxxxx  
 Registering to: subscription.rhsm.redhat.com:443/subscription  
 The system has been registered with ID: 3bc00519-9c2c-4a3a-bd25-d643f6818167  
 The registered system name is: ip-172-31-34-220.ap-south-1.compute.internal  
@@ -69,7 +69,7 @@ The registered system name is: ip-172-31-34-220.ap-south-1.compute.internal
 ```
 ## Optional Step:  To view the types of service-level available for our subscriptions. If we don't have any subscriptions we can see only "Self-Support" in **"subscription-manager service-level --list"** command
 ```
-[root@ip-172-31-34-220 ~]# subscription-manager service-level --list
+[root@ip- ~]# subscription-manager service-level --list
 subscription-manager service-level --list
 +-------------------------------------------+
           Available Service Levels
@@ -78,22 +78,22 @@ Standard
 None
 Premium
 Self-Support
-[root@ip-172-31-34-220 ~]#
+[root@ip- ~]#
 ```
 
 If you still don't have any subscription purchased you can use still use RHEL for personal use by setting the service-level to **Self-Support** and use the **Red Hat Developer Subscription for Individuals** subscription
 
 ```
-[root@ip-172-31-34-220 ~]# subscription-manager service-level --list
+[root@ip- ~]# subscription-manager service-level --list
 +-------------------------------------------+
            Available Service Levels
 +-------------------------------------------+
 Self-Support
-[root@ip-172-31-34-220 ~]# subscription-manager service-level --set=Self-Support
+[root@ip- ~]# subscription-manager service-level --set=Self-Support
 service_level_agreement set to "Self-Support".
-[root@ip-172-31-34-220 ~]# subscription-manager service-level --show
+[root@ip- ~]# subscription-manager service-level --show
 Current service level: Self-Support
-[root@ip-172-31-34-220 ~]# subscription-manager list --available
+[root@ip- ~]# subscription-manager list --available
 +-------------------------------------------+
     Available Subscriptions
 +-------------------------------------------+
@@ -162,7 +162,7 @@ Starts:              04/18/2021
 Ends:                04/18/2022
 Entitlement Type:    Physical
 
-[root@ip-172-31-34-220 ~]#
+[root@ip- ~]#
 ```
 
 ## 3. To see the list of subscriptions use, if we have multiple subscriptions multiple entries might be shown, each having uniq "**Pool ID**"
@@ -214,7 +214,7 @@ Repository 'rhel-6-server-rhv-4-agent-beta-debug-rpms' is enabled for this syste
 
 ## Optional Important Step: To update to a particular release by mentioning the release
 ```
-[root@ip-172-31-34-220 ~]# subscription-manager release --list
+[root@ip- ~]# subscription-manager release --list
 +-------------------------------------------+
           Available Releases
 +-------------------------------------------+
@@ -223,6 +223,6 @@ Repository 'rhel-6-server-rhv-4-agent-beta-debug-rpms' is enabled for this syste
 8.1
 8.2
 8.3
-[root@ip-172-31-34-220 ~]# subscription-manager release --set=8.3
-[root@ip-172-31-34-220 ~]# subscription-manager release show                    (To view the current set release)
+[root@ip- ~]# subscription-manager release --set=8.3
+[root@ip- ~]# subscription-manager release show                    (To view the current set release)
 ```
