@@ -4,10 +4,10 @@
 * List and Attach to the Subscription by mentioning the pool id (subscription-manager list --available; subscription-manager attach --pool=<POOLID>) 
 * List and enable the repo for update (subscription-manager repo --list; subscription-manager repo --enable=<REPONAME>) 
 
-## 1. Configuring internet proxy details (proxy_hostname=85.254.112.20, proxy_port=8080)  
+## 1. Configuring internet proxy details (proxy_hostname=10.10.11.127, proxy_port=8080)  
 ```
 [root@ip-172-31-34-220 ~]# subscription-manager config  
-subscription-manager config --server.proxy_hostname=85.254.112.20 --server.proxy_port=8080  
+subscription-manager config --server.proxy_hostname=10.10.11.127--server.proxy_port=8080  
 subscription-manager config  
 ```
 ## 2. To see the status of the subscription. If already subscribed it will show as **"Subscribed"** or **"Unknown"** 
