@@ -1,6 +1,8 @@
 * Config Internet Proxy (subscription-manager config)  
 * Check Subscription Status (subscription-manager list)  
 * Register System (subscription-manager register)  
+* List and Attach to the Subscription by mentioning the pool id (subscription-manager list --available; subscription-manager attach --pool=<POOLID>) 
+* List and enable the repo for update (subscription-manager repo --list; subscription-manager repo --enable=<REPONAME>) 
 
 1. Configuring internet proxy details (proxy_hostname=85.254.112.20, proxy_port=8080)  
 ```
@@ -182,7 +184,7 @@ Status: Subscribed
 Repository 'rhel-6-server-rhv-4-agent-beta-debug-rpms' is enabled for this system.
 ```
 
-Optional Important Step To update to a particular release by mentioning the release
+Optional Important Step: To update to a particular release by mentioning the release
 ```
 [root@ip-172-31-34-220 ~]# subscription-manager release --list
 +-------------------------------------------+
@@ -194,5 +196,5 @@ Optional Important Step To update to a particular release by mentioning the rele
 8.2
 8.3
 [root@ip-172-31-34-220 ~]# subscription-manager release --set=8.3
-[root@ip-172-31-34-220 ~]# subscription-manager release status
+[root@ip-172-31-34-220 ~]# subscription-manager release status                                      (To view the current set release)
 ```
