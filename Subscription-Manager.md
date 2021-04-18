@@ -1,5 +1,5 @@
 * Config Internet Proxy (subscription-manager config)  
-* Check Subscription Status (subscription-manager list)  
+* Check Subscription Status (subscription-manager status; subscription-manager list)  
 * Register System (subscription-manager register)  
 * List and Attach to the Subscription by mentioning the pool id (subscription-manager list --available; subscription-manager attach --pool=<POOLID>) 
 * List and enable the repo for update (subscription-manager repo --list; subscription-manager repo --enable=<REPONAME>) 
