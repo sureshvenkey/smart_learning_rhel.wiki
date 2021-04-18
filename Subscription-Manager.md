@@ -1,3 +1,4 @@
+config Internet Proxy (Config) --> Check Registeraion Status (list)--> Register System (register)-->
 1. Configuring internet proxy details (proxy_hostname=85.254.112.20, proxy_port=8080)  
 ```
 subscription-manager config  
