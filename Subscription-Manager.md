@@ -8,7 +8,7 @@
 subscription-manager config --server.proxy_hostname=85.254.112.20 --server.proxy_port=8080  
 subscription-manager config  
 ```
-2. To see the status of subscription.  
+2. To see the status of the subscription. If already subscribed it will show as **"Subscribed"** or **"Unknown"** If 
 ```
 [root@ip-172-31-34-220 ~]# subscription-manager list
 +-------------------------------------------+
@@ -22,6 +22,15 @@ Status:         Subscribed
 Status Details:
 Starts:         04/18/2021
 Ends:           04/18/2022
+[root@ip-172-31-34-220 ~]# subscription-manager status
++-------------------------------------------+
+   System Status Details
++-------------------------------------------+
+Overall Status: Current
+
+System Purpose Status: Matched
+
+[root@ip-172-31-34-220 ~]#
 [root@ip-172-31-34-220 yum.repos.d]# subscription-manager register --username=sureshvenkey --password=xxxxxxxxx  
 Registering to: subscription.rhsm.redhat.com:443/subscription  
 The system has been registered with ID: 3bc00519-9c2c-4a3a-bd25-d643f6818167  
