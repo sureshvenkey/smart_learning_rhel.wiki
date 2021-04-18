@@ -1,4 +1,4 @@
-* config Internet Proxy (subscription-manager config)  
+* Config Internet Proxy (subscription-manager config)  
 * Check Subscription Status (subscription-manager list)  
 * Register System (subscription-manager register)  
 
@@ -29,7 +29,7 @@ The registered system name is: ip-172-31-34-220.ap-south-1.compute.internal
 [root@ip-172-31-34-220 yum.repos.d]# 
 ```
 Optional Step:  
-To view the types of service-level available for our subscriptions. If we don't have any subscriptions we can see only "Self-Support" in
+To view the types of service-level available for our subscriptions. If we don't have any subscriptions we can see only "Self-Support" in **"subscription-manager service-level --list"** command
 ```
 [root@ip-172-31-34-220 ~]# subscription-manager service-level --list
 subscription-manager service-level --list
