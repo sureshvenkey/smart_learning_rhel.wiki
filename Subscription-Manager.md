@@ -11,9 +11,38 @@ subscription-manager list
 Registering to: subscription.rhsm.redhat.com:443/subscription  
 The system has been registered with ID: 3bc00519-9c2c-4a3a-bd25-d643f6818167  
 The registered system name is: ip-172-31-34-220.ap-south-1.compute.internal  
-```
 [root@ip-172-31-34-220 yum.repos.d]# 
+```
 3. To see the list of subscriptions use, if we have multiple subscriptions multiple entries might be shown, each having uniq "**Pool ID**"
+```
 subscription-manager list --available
+root@kerneltalks # subscription-manager list --available
++-------------------------------------------+
+Available Subscriptions
++-------------------------------------------+
+_**Subscription Name: Red Hat Enterprise Linux for Virtual Datacenters, Standard**_
+Provides: Red Hat Beta
+Red Hat Software Collections (for RHEL Server)
+Red Hat Enterprise Linux Atomic Host Beta
+Oracle Java (for RHEL Server)
+Red Hat Enterprise Linux Server
+dotNET on RHEL (for RHEL Server)
+Red Hat Enterprise Linux Atomic Host
+Red Hat Software Collections Beta (for RHEL Server)
+Red Hat Developer Tools Beta (for RHEL Server)
+Red Hat Developer Toolset (for RHEL Server)
+Red Hat Developer Tools (for RHEL Server)
+SKU: RH00050
+Contract: xxxxxxxx
+_**Pool ID: 8a85f98c6011059f0160110a2ae6000f**_
+Provides Management: Yes
+Available: Unlimited
+Suggested: 0
+_**Service Level: Standard**_
+_**Service Type: L1-L3**_
+Subscription Type: Stackable (Temporary)
+Ends: 12/01/2018
+System Type: Virtual
+```
 
 
